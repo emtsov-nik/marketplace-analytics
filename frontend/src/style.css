@@ -1,0 +1,69 @@
+:root {
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  color: #192d29;
+  background: #edf2ef;
+  font-synthesis: none;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.5;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 1540px; margin: auto; padding: clamp(14px, 3vw, 46px); }
+header, .section-title, .actions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+header { margin-bottom: 22px; }
+.brand { background: #123f36; color: white; border-radius: 12px; padding: 12px; font-weight: 800; letter-spacing: .08em; }
+.subtitle, .muted, .empty { color: #526760; margin: 0; }
+.subtitle { font-size: .86rem; }
+h1, h2, h3 { line-height: 1.2; margin: 0; }
+h1 { font-size: clamp(1.7rem, 4vw, 2.65rem); letter-spacing: -.045em; }
+h2 { font-size: 1.17rem; }
+h3 { font-size: 1rem; margin-top: 1rem; }
+.actions { margin-left: auto; }
+.panel, .metric { background: white; border: 1px solid #dce7df; border-radius: 14px; }
+.panel { min-width: 0; padding: clamp(12px, 2vw, 21px); margin-bottom: 14px; }
+.section-title { justify-content: space-between; }
+.filters, .fields { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; }
+.fields { margin-top: 16px; }
+label { display: grid; gap: 5px; color: #36554b; font-size: .85rem; font-weight: 600; }
+input, select, button { font: inherit; border-radius: 8px; min-height: 42px; padding: 7px 11px; }
+input, select { border: 1px solid #a9bdb5; color: #19352f; background: white; min-width: 0; max-width: 100%; }
+button { cursor: pointer; border: 1px solid transparent; background: #125746; color: white; font-weight: 650; }
+button:hover { background: #0c4134; }
+button.secondary { background: #eaf2ed; border-color: #c7dbd1; color: #164b3e; }
+button.secondary:hover { background: #d7e9df; }
+button.compact { min-height: 34px; padding: 3px 8px; }
+button:disabled { opacity: .6; cursor: wait; }
+:focus-visible { outline: 3px solid #a65b13; outline-offset: 3px; }
+.metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 155px), 1fr)); gap: 10px; margin-bottom: 14px; }
+.metric { min-width: 0; padding: 15px; display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: 5px; }
+.metric span, .metric small { font-size: .85rem; color: #526760; }
+.metric strong { font-size: clamp(1.25rem, 2.1vw, 1.8rem); line-height: 1.2; overflow-wrap: anywhere; }
+.featured { background: #123f36; color: white; border-color: #123f36; }
+.featured span { color: #e0f1e9; }
+.columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.table-scroll { overflow-x: auto; margin-top: 10px; }
+table { border-collapse: collapse; width: 100%; font-size: .875rem; text-align: left; }
+th, td { padding: 9px 8px; border-bottom: 1px solid #e4ebe7; white-space: nowrap; }
+th { background: #f4f7f5; color: #3a554b; }
+tbody tr:last-child td { border: 0; }
+.muted, .empty { margin-top: 8px; font-size: .86rem; }
+.error { color: #8a2517; background: #fcebe5; padding: 10px; border-radius: 8px; }
+.chart { margin-top: 12px; }
+.legend { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 8px; font-size: .85rem; }
+.legend span::before { content: ''; display: inline-block; width: .8em; height: .8em; margin-right: .45em; border-radius: 3px; background: #217a61; }
+.legend span:nth-child(2)::before { background: #be7526; }
+.legend .loss-key::before { background: #a6342d; }
+.chart-day { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 10px; padding: 6px 0; font-size: .82rem; }
+.bars, .chart-values { display: grid; gap: 3px; }
+.track { height: 11px; background: #f0f4f1; border-radius: 4px; }
+.bar { height: 100%; border-radius: inherit; }
+.profit { background: #217a61; }
+.loss { background: #a6342d; }
+.expense { background: #be7526; }
+.chart-values { text-align: right; }
+@media (max-width: 900px) { .columns { grid-template-columns: 1fr; gap: 0; } }
+@media (max-width: 550px) {
+  .actions { margin-left: 0; width: 100%; }
+  .filters label, .fields label { flex: 1 1 130px; min-width: 0; }
+}
+
