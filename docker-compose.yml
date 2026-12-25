@@ -1,0 +1,11 @@
+services:
+  expim:
+    build: .
+    ports:
+      - "127.0.0.1:${EXPIM_PORT:-8000}:8000"
+    volumes:
+      - expim_data:/app/data
+    restart: unless-stopped
+volumes:
+  expim_data:
+    name: ${EXPIM_VOLUME_NAME:-expim_expim_data}

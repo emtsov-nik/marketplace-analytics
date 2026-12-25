@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+data/*.db
+data/*.db-*
+.env
+.node-runtime/
+.node-runtime.zip
+*.tsbuildinfo
+.qa/
+.launch/
+.launch-linux/
+.venv-linux/
+logs/

@@ -1,0 +1,16 @@
+.git
+.venv
+venv
+node_modules
+frontend/node_modules
+tests/browser/node_modules
+frontend/dist
+data
+__pycache__
+*.pyc
+.node-runtime*
+.qa
+.launch
+.launch-linux
+.venv-linux
+logs
